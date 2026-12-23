@@ -1,0 +1,15 @@
+Une entreprise souhaite développer une application permettant : 
+- De suivre les abonnements de ses clients.
+- De déterminer le status d'un abonnement : actif, en période de grâce ou expiré.
+- De calculer la date de renouvelement.
+- De fournir la date limite après application des jours de grâces.
+- De donner le nombre de jours restant avant le renouvellement.
+- De calculer le temps écouler depuis le début de l'abonement sous-forme d'années, de mois et de jours.
+- De calculer le temps écoulé depuis la derniere tentative de paiement.
+- De detecter une dernière tentative situé dans le futur. 
+- Il tient compte des informations tels que :
+   - Le nom du client.
+   - Sa date de début.
+   - Sa durée en mois.
+   - Le nombre de jours de grâce accordée aprés la fin de son écheance.
+   - La date et l'heure de sa derniere tentative de paiement.
